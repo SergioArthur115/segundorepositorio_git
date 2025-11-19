@@ -1,1 +1,1 @@
-"# segundorepositorio_git" 
+Projeto destinado a pratica de como criar e configurar um repositório no github
